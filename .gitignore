@@ -1,0 +1,8 @@
+build/
+libraries/
+.DS_Store
+__pycache__/
+*.pyc
+editor/node_modules/
+scripts/last-program.json
+tests/vm 2.cpp
